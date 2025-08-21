@@ -1,0 +1,12 @@
+# Pastas de build do IntelliJ
+/out/
+
+# Arquivos de configuração do IntelliJ
+*.iml
+.idea/
+
+# Arquivos temporários de sistema
+.DS_Store
+
+# Logs
+*.log
